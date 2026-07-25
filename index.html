@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meet The Fans, a team of determined competitors, finalists, winners, and lovable chaos.">
+  <title>The Fans | Meet the Team</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar">
+      <a class="logo" href="#top">THE FANS</a>
+      <a class="nav-link" href="#members">Members</a>
+    </nav>
+
+    <div class="hero-content" id="top">
+      <p class="eyebrow">LOUD. LOYAL. READY TO WIN.</p>
+      <h1>Meet <span>The Fans</span></h1>
+      <p class="hero-text">
+        A team of winners, finalists, artists, wild cards, and people who may
+        or may not know what they are doing.
+      </p>
+      <a class="button" href="#members">Meet the Team</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="section-label">THE ROSTER</p>
+      <h2>Seven players. One team.</h2>
+      <p>
+        Click any member to put them in the spotlight.
+      </p>
+    </section>
+
+    <section class="members-grid" id="members">
+      <article class="member-card" tabindex="0"
+        data-name="Puddle"
+        data-tagline="Figures it out eventually."
+        data-description="I'm Puddle, and I'm really good at not knowing what I'm doing until I'm finished doing said thing.">
+        <div class="avatar">🌹</div>
+        <h3>Puddle</h3>
+        <p class="role">The Improviser</p>
+        <p>Really good at not knowing what they're doing until it is already done.</p>
+        <button class="spotlight-button" type="button">Spotlight</button>
+      </article>
+
+      <article class="member-card" tabindex="0"
+        data-name="Raif"
+        data-tagline="Either amazing or terrible. No in-between."
+        data-description="I'm Raif. I'm a 50/50 person because I'm either good or bad. Also, Ronald McDonald is trying to hunt me.">
+        <div class="avatar">🍟</div>
+        <h3>Raif</h3>
+        <p class="role">The Wild Card</p>
+        <p>A true 50/50 player currently being hunted by Ronald McDonald.</p>
+        <button class="spotlight-button" type="button">Spotlight</button>
+      </article>
+
+      <article class="member-card" tabindex="0"
+        data-name="Lokye"
+        data-tagline="Fresh out of bubblegum."
+        data-description="I'm Lokye. I'm here to kick bubblegum and chew ass, and I'm fresh outta bubblegum.">
+        <div class="avatar">🫧</div>
+        <h3>Lokye</h3>
+        <p class="role">The Menace</p>
+        <p>Here to kick bubblegum and chew ass. Fresh out of bubblegum.</p>
+        <button class="spotlight-button" type="button">Spotlight</button>
+      </article>
+
+      <article class="member-card" tabindex="0"
+        data-name="Tobi"
+        data-tagline="A proven camp champion."
+        data-description="I'm Tobi, and I won a camp before, so this makes me very awesome—as long as I don't quit because of real-life issues.">
+        <div class="avatar">🏆</div>
+        <h3>Tobi</h3>
+        <p class="role">The Champion</p>
+        <p>Already won a camp before, which officially makes Tobi very awesome.</p>
+        <button class="spotlight-button" type="button">Spotlight</button>
+      </article>
+
+      <article class="member-card" tabindex="0"
+        data-name="Angelzz"
+        data-tagline="Calm, collected, and ready."
+        data-description="Angelzz has arrived with one simple message: alr.">
+        <div class="avatar">🍃</div>
+        <h3>Angelzz</h3>
+        <p class="role">The Chill One</p>
+        <p>Arrived, looked at the competition, and simply said: “alr.”</p>
+        <button class="spotlight-button" type="button">Spotlight</button>
+      </article>
+
+      <article class="member-card" tabindex="0"
+        data-name="MajorPain"
+        data-tagline="Two-time finalist and art challenge threat."
+        data-description="I'm MajorPain, a two-time finale maker. I do well in Survivor games, especially art challenges, and I have both a recent final three placement and a past win.">
+        <div class="avatar">💥</div>
+        <h3>MajorPain</h3>
+        <p class="role">The Veteran</p>
+        <p>A two-time finale maker, past winner, and serious art challenge threat.</p>
+        <button class="spotlight-button" type="button">Spotlight</button>
+      </article>
+
+      <article class="member-card captain-card" tabindex="0"
+        data-name="Turtwig Playz"
+        data-tagline="Here to win—and built the website."
+        data-description="Hey y'all, I'm Turt. I'm here to win, and I made this whole site, so you know I'm good! :)">
+        <div class="avatar">🐢</div>
+        <h3>Turtwig Playz</h3>
+        <p class="role">The Webmaster</p>
+        <p>Here to win. Also made the whole site, so you already know Turt is good.</p>
+        <button class="spotlight-button" type="button">Spotlight</button>
+      </article>
+    </section>
+
+    <section class="spotlight" aria-live="polite">
+      <p class="section-label">MEMBER SPOTLIGHT</p>
+      <div class="spotlight-content">
+        <div>
+          <h2 id="spotlight-name">Choose a member</h2>
+          <p id="spotlight-tagline">Click a card above to learn more about them.</p>
+        </div>
+        <blockquote id="spotlight-description">
+          The Fans are ready to make some noise.
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built by Turtwig Playz for The Fans.</p>
+    <p id="year"></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
